@@ -1,8 +1,9 @@
 # How to start OOT daemon
 
 1. Install docker: https://docs.docker.com/install/linux/docker-ce/ubuntu/
-2. Modify `assetchain-start.sh` with custom rpc user and password
-3. Run it: `bash assetchain-start.sh`
+2. Get the quick start kit: `git clone https://github.com/Utrum/start-oot-cli`
+3. Modify `assetchain-start.sh` with custom rpc user and password
+4. Run it: `bash assetchain-start.sh`
 
 
 #### Eliminating change addresses
