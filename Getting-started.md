@@ -1,12 +1,12 @@
 We can use curl to communicate with the daemon, for example:
 
 ```shell
-curl --url <user>:<password>@127.0.0.1:12467 --data '{"method": "getinfo"}'
+curl --url <rpcuser>:<rpcpassword>@127.0.0.1:12467 --data '{"method": "getinfo"}'
 ```
 
 As we can see, the output is a json string. We can parse it with `jq` (install it if missing):
 ```shell
-curl -s --url <user>:<password>@127.0.0.1:12467 --data '{"method": "getinfo"}' | jq
+curl -s --url <rpcuser>:<rpcpassword>@127.0.0.1:12467 --data '{"method": "getinfo"}' | jq
 ```
 Output:
 ```javascript
